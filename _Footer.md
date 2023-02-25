@@ -1,1 +1,1 @@
-![SlimeShell](https://user-images.githubusercontent.com/57733446/221352836-3868a210-9c19-49cd-bbcb-b5ee007fb436.png)
+![SlimeShell](https://user-images.githubusercontent.com/57733446/221355431-e0e53f13-025a-4fa4-9120-b57f02f028eb.gif)
