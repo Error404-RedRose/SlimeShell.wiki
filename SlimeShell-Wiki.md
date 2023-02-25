@@ -4,7 +4,7 @@ Preview of the current Application.
 ## Welcome to SlimeShell!
   * If you like this Application, Star this Git and Thanks if you do so! ^~^
 ## FAQ
-  * How do I set this up? --> Please look over the Git project file: [PROJECT README].
+  * How do I set this up? --> Please look over the project file named: [PROJECT README].
   * Run "npm install" --> Will acquire all npm modules and dependencies needed. However node.js runtime language is needed to use node.js Code/Applications.
   * Create a shortcut of the .Bat file located in the project startup folder and move to where you like and set a icon if you like as there is no app brand icon yet, and this will always be changeable by the user.
   * In the config folder you will find the main shellConfig.js which you can edit things I currently have setup for simple main config editing. This later will be ported to be able to use a in-app editor for modifying the config with selections and other ease of access customization.
