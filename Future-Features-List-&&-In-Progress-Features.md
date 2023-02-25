@@ -1,6 +1,7 @@
 # Developing Features Notes
-* Not all may be included in final build
-* Priority Ranking have been set to each feature here
+* Not all may be included in final release build.
+* Priority Ranking have been set to each feature here.
+* Some have been marked as "Idea"
 
 ## In Progress
 * InApp Reloading
@@ -13,7 +14,7 @@
 * FX Layer to background
 
 ## Future Features List 
-### Local Secure Chat API (Low) --> 
+### Local Secure Chat API (Low) (Idea) --> 
 * Using the Shell Console create a chat application that securely connects to a Web API Hosted Chat Server.
 * Must include In-App Account creation.
 * Must Include pasteable images.
