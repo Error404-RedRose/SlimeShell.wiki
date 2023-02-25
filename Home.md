@@ -1,2 +1,2 @@
-A page that is required by Github but is quite pointless at the moment.
-as pages grow this will be treated as index page.
+### The SlimeShell Wiki Page will give you all the info you need on SlimeShell
+### If you are curious about In Progress or Upcoming Features look into the Features Page
