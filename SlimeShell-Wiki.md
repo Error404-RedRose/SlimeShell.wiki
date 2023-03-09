@@ -11,10 +11,12 @@ Preview of the current Application.
   * InApp Shell Logs (Includes a Simple Function for your own custom InApp Logs)
   * UI is Not Buggy and Can be Warped But is Prefered at Widescreen Resolutions
   * Config File ((Much to add yet) ++ (Needing a InApp Config Editor))
+## Installation
+  * Grab the Git as a Zip or Pull the Repo.
+  * Run "npm install" in CMD Terminal the Root Project Folder.
+  * Installation Finished... Just please Read the [PROJECT README].
+  * If you want a working Boot Shortcut --> Recreate a shortcut of the .Bat file in Startup and Customize + Move where desired.
 ## FAQ
-  * How do I set this up? --> Please look over the project file named: [PROJECT README].
-  * Run "npm install" --> Will acquire all npm modules and dependencies needed. However node.js runtime language is needed to use node.js Code/Applications.
-  * Create a shortcut of the .Bat file located in the project startup folder and move to where you like and set a icon if you like as there is no app brand icon yet, and this will always be changeable by the user.
   * In the config folder you will find the main shellConfig.js which you can edit things I currently have setup for simple main config editing. This later will be ported to be able to use a in-app editor for modifying the config with selections and other ease of access customization.
   * SlimeShell will always be open source and will not be contained as a built .exe as this will ruin users full on customization editing.
   * There is no layout needed for any reports on Issues just be humanly clear about it at least or use the similar typical templates so many other Gits use which can be annoying cuz they just block it out if its not reported properly to their template. 🤷
