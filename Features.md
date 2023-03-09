@@ -1,3 +1,12 @@
+# Currently Working Features
+* Reload Button
+* Writing Messages to Shell
+* Clearing Messages of Shell
+* Notepad (That is Appended to Shell)
+* InApp Shell Logs (Includes a Simple Function for your own custom InApp Logs)
+* UI is Not Buggy and Can be Warped But is Prefered at Widescreen Resolutions
+* Config File ((Much to add yet) ++ (Needing a InApp Config Editor))
+
 # Developing Features Notes
 * Not all may be included in final release build.
 * Priority Ranking have been set to each feature here.
