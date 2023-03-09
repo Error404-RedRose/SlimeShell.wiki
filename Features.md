@@ -17,7 +17,7 @@
 * CMD Console
 * Keyboard Input (++Extened)
 * FX Layer to background
-* File Browser (++Folder Open in +Windows_CommandPrompt((Location Add to CMD Shell Path InApp) + Windows_FileExplorer))
+* File Browser +InApp Shell_CMD Path +Open Path as Win_FileExplorer
 
 ## Future Features List 
 ### Local Secure Chat API (Low) (Idea)
