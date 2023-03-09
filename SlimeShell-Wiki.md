@@ -1,6 +1,6 @@
 Preview of the current Application.
 -------------------------------------
-![image](https://user-images.githubusercontent.com/57733446/223978950-f21991b8-1093-4cf9-a172-b77b65b588ff.png)
+![image](https://user-images.githubusercontent.com/57733446/223979328-09bc4821-4284-4a8a-b68e-2dc19354875f.png)
 ## Welcome to SlimeShell!
   * If you like this Application, Star this Git and Thanks if you do so! ^~^
 ## FAQ
