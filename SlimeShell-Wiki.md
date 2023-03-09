@@ -3,6 +3,14 @@ Preview of the current Application.
 ![image](https://user-images.githubusercontent.com/57733446/223979328-09bc4821-4284-4a8a-b68e-2dc19354875f.png)
 ## Welcome to SlimeShell!
   * If you like this Application, Star this Git and Thanks if you do so! ^~^
+## Currently Working Features
+  * Reload Button
+  * Writing Messages to Shell
+  * Clearing Messages of Shell
+  * Notepad (That is Appended to Shell)
+  * InApp Shell Logs (Includes a Simple Function for your own custom InApp Logs)
+  * UI is Not Buggy and Can be Warped But is Prefered at Widescreen Resolutions
+  * Config File ((Much to add yet) ++ (Needing a InApp Config Editor))
 ## FAQ
   * How do I set this up? --> Please look over the project file named: [PROJECT README].
   * Run "npm install" --> Will acquire all npm modules and dependencies needed. However node.js runtime language is needed to use node.js Code/Applications.
