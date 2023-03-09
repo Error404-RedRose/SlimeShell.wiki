@@ -4,13 +4,13 @@ Preview of the current Application.
 ## Welcome to SlimeShell!
   * If you like this Application, Star this Git and Thanks if you do so! ^~^
 ## Finished Features
+  * Basic Config File Configuration (Background + Few Color Options and Window Options)
   * Reload Button
   * Writing Messages to Shell
   * Clearing Messages of Shell
   * Notepad (That is Appended to Shell)
   * InApp Shell Logs (Includes a Simple Function for your own custom InApp Logs)
   * UI is Not Buggy and Can be Warped But is Prefered at Widescreen Resolutions
-  * Config File ((Much to add yet) ++ (Needing a InApp Config Editor))
 ## Installation
   * Grab the Git as a Zip or Pull the Repo.
   * Run "npm install" in CMD Terminal the Root Project Folder.
