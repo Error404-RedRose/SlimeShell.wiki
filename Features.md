@@ -1,4 +1,4 @@
-# Currently Working Features
+# Finished Features
 * Reload Button
 * Writing Messages to Shell
 * Clearing Messages of Shell
