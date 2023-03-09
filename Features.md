@@ -13,14 +13,11 @@
 * Some have been marked as "Idea".
 
 ## In Progress
-* InApp Reloading
 * InApp Interface Customization
 * CMD Console
-* Shell Log
-* Note Shell
-* Keyboard Input
-* Nicer Buttons
+* Keyboard Input (++Extened)
 * FX Layer to background
+* File Browser (++Folder Open in +Windows_CommandPrompt((Location Add to CMD Shell Path InApp) + Windows_FileExplorer))
 
 ## Future Features List 
 ### Local Secure Chat API (Low) (Idea)
@@ -44,9 +41,6 @@
 * As I planned before I would like FX layers to sweeten this up.
 * Make it also easily customizable.
 * SFX to spice up the theme.
-
-### Inapp Reloading (Highly Important)
-* Currently heavily needed feature.
 
 ### InApp Customization Shell (Important)
 * App App Customization Button.
