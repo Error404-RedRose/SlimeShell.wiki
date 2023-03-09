@@ -3,7 +3,7 @@ Preview of the current Application.
 ![image](https://user-images.githubusercontent.com/57733446/223979328-09bc4821-4284-4a8a-b68e-2dc19354875f.png)
 ## Welcome to SlimeShell!
   * If you like this Application, Star this Git and Thanks if you do so! ^~^
-## Currently Working Features
+## Finished Features
   * Reload Button
   * Writing Messages to Shell
   * Clearing Messages of Shell
